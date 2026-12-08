@@ -1,0 +1,3 @@
+﻿内置运行组件：Python 3.13、RapidOCR、ONNX Runtime、Pillow、NumPy、OpenCV、Shapely、OmegaConf、cryptography、websocket-client、Node.js、@nexbrowser/mcp及其依赖。
+各组件原有的许可证与NOTICE保留在_internal相应目录；Node许可证位于_internal/nex-mcp-runtime/Node-LICENSE.txt。
+NEX浏览器为外部程序，需用户另行安装。

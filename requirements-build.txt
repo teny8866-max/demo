@@ -1,0 +1,10 @@
+PyInstaller==6.22.0
+rapidocr==3.10.0
+onnxruntime==1.32.0
+omegaconf==2.4.0
+shapely==2.2.0
+pillow==13.0.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+cryptography==46.0.3
+websocket-client==1.9.2

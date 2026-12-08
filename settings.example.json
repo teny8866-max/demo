@@ -1,0 +1,61 @@
+{
+  "profile": "1",
+  "browser_provider": "nex",
+  "retries": 5,
+  "nex_user_data_dir": "auto",
+  "nex_api_port": "auto",
+  "nex_team_id": "auto",
+  "nex_create_count": 1,
+  "nex_create_names": [
+    "1"
+  ],
+  "nex_create_missing": false,
+  "simprint_root": "auto",
+  "simprint_proxy_name": "",
+  "simprint_require_proxy": true,
+  "execution": "host",
+  "mode": "all",
+  "resume_step": "auto",
+  "run_intent": "new",
+  "source_mode": "pickup",
+  "emails_path": "",
+  "codes_path": "",
+  "username_path": "",
+  "password_path": "",
+  "credentials_random": true,
+  "keep_form": true,
+  "parallel_enabled": false,
+  "profiles": [
+    "1"
+  ],
+  "profile_slots": {
+    "1": 0
+  },
+  "repo_enabled": false,
+  "repo_name": "my-first-repo",
+  "repo_random": true,
+  "repo_private": true,
+  "oauth_enabled": true,
+  "oauth_base_url": "",
+  "zhike_base_url": "https://api.zkaiusfree.com",
+  "restriction_recovery_once": false,
+  "restriction_reopen_once": true,
+  "typing_mode": "chars",
+  "typing_delay_ms": 150,
+  "field_pause_seconds": 1.5,
+  "vmrun_path": "",
+  "vmx_path": "",
+  "share_name": "NexWorkflow392",
+  "start_hotkey": {
+    "key": "F6",
+    "ctrl": false,
+    "alt": false,
+    "shift": false
+  },
+  "stop_hotkey": {
+    "key": "F7",
+    "ctrl": false,
+    "alt": false,
+    "shift": false
+  }
+}
